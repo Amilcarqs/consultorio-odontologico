@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+env/
+
+# Archivos de entorno
+.env
+
+# Base de datos SQLite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
